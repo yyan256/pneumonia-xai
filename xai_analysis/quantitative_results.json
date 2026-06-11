@@ -1,0 +1,20 @@
+{
+  "bacterial": {
+    "deletion": 0.9114984891062877,
+    "deletion_std": 0.09563951305946133,
+    "insertion": 0.9317591326245261,
+    "insertion_std": 0.09337195170707967
+  },
+  "normal": {
+    "deletion": 0.47731031877911106,
+    "deletion_std": 0.14184368021087032,
+    "insertion": 0.6347973733630776,
+    "insertion_std": 0.06312107362902848
+  },
+  "viral": {
+    "deletion": 0.8704591078153255,
+    "deletion_std": 0.0910534705769646,
+    "insertion": 0.8988712681617471,
+    "insertion_std": 0.07848526985602335
+  }
+}
